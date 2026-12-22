@@ -1,83 +1,67 @@
-# youtsuho
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:236ad3,100:905cde&height=200&section=header&text=Hey%2C%20I'm%20youtsuho&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=36">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:236ad3,100:905cde&height=200&section=header&text=Hey%2C%20I'm%20youtsuho&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=36" alt="header">
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:236ad3,100:905cde&height=200&section=header&text=Hey%2C%20I'm%20youtsuho&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=36" alt="Hey, I'm youtsuho">
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=500&lines=Build+%2B+Break+%2B+Repeat;Open+Source+%E2%9D%A4%EF%B8%8F;Rust+%7C+TypeScript+%7C+JavaScript;Founder+%40+livonix)](https://git.io/typing-svg)
+[![Build + Break + Repeat · Open Source · Rust, TypeScript, JavaScript · Founder @ livonix](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=500&lines=Build+%2B+Break+%2B+Repeat;Open+Source+%E2%9D%A4%EF%B8%8F;Rust+%7C+TypeScript+%7C+JavaScript;Founder+%40+livonix)](https://git.io/typing-svg)
 
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Visitors-000?style=for-the-badge&logo=github&logoColor=white&color=236ad3" />
-  <img src="https://img.shields.io/github/followers/youtsuhodev?style=for-the-badge&logo=github&label=Followers&color=236ad3" />
-  <img src="https://img.shields.io/github/stars/youtsuhodev?style=for-the-badge&logo=github&label=Stars&color=f5c542" />
-</p>
-
----
-
-### 👋 Professional Introduction
-
-<p align="center">
-  <a href="https://discord.com/users/1532088708466213050"><img src="https://lanyard.cnrad.dev/api/1532088708466213050?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=16px&idleMessage=Probably%20coding..." alt="Discord Presence"/></a>
-</p>
-
-<p align="center">
-  Software Engineer & Open Source Contributor | Building tools, bots, and frameworks
+  <a href="https://discord.com/users/1532088708466213050"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.linkedin.com/in/youtsuho"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://x.com/youtsuho"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://mastodon.social/@youtsuho"><img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon"></a>
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-```yaml
-location:    🏠 Based in France
-focus:       🔧 Software Engineering · Bot Development · Open Source
-org:         🏢 Founder of livonix
-linkedin:    linkedin.com/in/youtsuho
-twitter:     x.com/youtsuho
-mastodon:    mastodon.social/@youtsuho
-```
-
-I'm a professional software engineer specializing in Rust, TypeScript, and JavaScript. I focus on building robust tools, Discord bots, and open source software. I'm the founder of **livonix**, a company dedicated to innovative software solutions.
-
-**Skills:** Rust · TypeScript · JavaScript · Python · C++ · Dart · Node.js
+I'm a software engineer based in France, working mainly with **Rust**, **TypeScript** and **JavaScript**. I build tools, Discord bots and open source software, and I'm the founder of **livonix**.
 
 ---
 
 ### 🛠️ Tech Stack
 
-<center>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,ts,js,py,cpp,dart,nodejs,go,astro&theme=dark&perline=10" /></a>
-</center>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,ts,js,py,cpp,dart,nodejs,go,astro&theme=dark&perline=10" alt="Rust, TypeScript, JavaScript, Python, C++, Dart, Node.js, Go, Astro"></a>
+</p>
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?label=Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyoutsuhodev&style=for-the-badge&color=236ad3" />
-  <img src="https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fyoutsuhodev%2Fdiscord.js-selfbot-youtsuho-v13&style=for-the-badge&color=f5c542" />
-  <img src="https://img.shields.io/github/followers/youtsuhodev?style=for-the-badge&label=Followers&color=905cde" />
+  <img src="https://img.shields.io/badge/dynamic/json?label=Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyoutsuhodev&style=for-the-badge&color=236ad3" alt="Public repositories">
+  <img src="https://img.shields.io/github/stars/youtsuhodev?style=for-the-badge&label=Stars&color=f5c542" alt="Total stars">
+  <img src="https://img.shields.io/github/followers/youtsuhodev?style=for-the-badge&label=Followers&color=905cde" alt="Followers">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/youtsuhodev/youtsuhodev/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/youtsuhodev/youtsuhodev/output/github-contribution-grid-snake.svg" alt="Snake eating my GitHub contribution graph">
+  </picture>
 </p>
 
 ---
 
 ### 🚀 Featured Projects
 
-| Project | Description | |
-|---------|-------------|---|
-| [**discord.js-selfbot-youtsuho-v13**](https://github.com/youtsuhodev/discord.js-selfbot-youtsuho-v13) | Unofficial discord.js fork for selfbots - Advanced library for Discord selfbot development |
-| [**bugpedia**](https://github.com/youtsuhodev/bugpedia) | Bug tracking and knowledge base platform |
-| [**FreeTube2026**](https://github.com/youtsuhodev/FreeTube2026) | Open Source YouTube app for privacy-focused video viewing |
-| [**OpenSound**](https://github.com/livonix/OpenSound) | Desktop music streaming application |
-| [**Heartopia**](https://github.com/livonix/Heartopia) | Wiki platform for community knowledge sharing |
+| Project | Description | Stars |
+|---------|-------------|:-----:|
+| [**discord.js-selfbot-youtsuho-v13**](https://github.com/youtsuhodev/discord.js-selfbot-youtsuho-v13) | Unofficial discord.js fork for selfbots · [docs](https://discordjs-self-v13.netlify.app) | ![Stars](https://img.shields.io/github/stars/youtsuhodev/discord.js-selfbot-youtsuho-v13?style=flat&label=%E2%98%85&color=f5c542) |
+| [**bugpedia**](https://github.com/youtsuhodev/bugpedia) | Bug tracking and knowledge base platform · [bugpedia.org](https://bugpedia.org/) | ![Stars](https://img.shields.io/github/stars/youtsuhodev/bugpedia?style=flat&label=%E2%98%85&color=f5c542) |
+| [**FreeTube2026**](https://github.com/youtsuhodev/FreeTube2026) | Open source YouTube app for privacy-focused viewing | ![Stars](https://img.shields.io/github/stars/youtsuhodev/FreeTube2026?style=flat&label=%E2%98%85&color=f5c542) |
+| [**OpenSound**](https://github.com/youtsuhodev/OpenSound) | Desktop music streaming app with Discord Rich Presence (livonix) | ![Stars](https://img.shields.io/github/stars/youtsuhodev/OpenSound?style=flat&label=%E2%98%85&color=f5c542) |
 
 <p align="center">
-  <img src="https://api.star-history.com/svg?repos=youtsuhodev/discord.js-selfbot-youtsuho-v13&type=Date&theme=dark" width="500" />
+  <a href="https://star-history.com/#youtsuhodev/discord.js-selfbot-youtsuho-v13&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=youtsuhodev/discord.js-selfbot-youtsuho-v13&type=Date&theme=dark">
+      <img src="https://api.star-history.com/svg?repos=youtsuhodev/discord.js-selfbot-youtsuho-v13&type=Date" width="500" alt="Star history of discord.js-selfbot-youtsuho-v13">
+    </picture>
+  </a>
 </p>
 
 ---
@@ -85,9 +69,9 @@ I'm a professional software engineer specializing in Rust, TypeScript, and JavaS
 ### 🤝 Open Source Contributions
 
 <p align="center">
-  <a href="https://github.com/Legcord/Legcord"><img src="https://img.shields.io/badge/Legcord-Legcord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://github.com/Vendicated/Vencord"><img src="https://img.shields.io/badge/Vendicated-Vencord-000?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://github.com/LadybirdBrowser/ladybird"><img src="https://img.shields.io/badge/LadybirdBrowser-ladybird-236ad3?style=for-the-badge" /></a>
+  <a href="https://github.com/Legcord/Legcord/pulls?q=is%3Apr+is%3Amerged+author%3Ayoutsuhodev"><img src="https://img.shields.io/badge/Legcord-Legcord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Legcord"></a>
+  <a href="https://github.com/Vendicated/Vencord"><img src="https://img.shields.io/badge/Vendicated-Vencord-000?style=for-the-badge&logo=discord&logoColor=white" alt="Vencord"></a>
+  <a href="https://github.com/LadybirdBrowser/ladybird"><img src="https://img.shields.io/badge/LadybirdBrowser-ladybird-236ad3?style=for-the-badge" alt="Ladybird"></a>
 </p>
 
 ---
@@ -96,7 +80,7 @@ I'm a professional software engineer specializing in Rust, TypeScript, and JavaS
 
 | Project | Description |
 |---------|-------------|
-| **OpenSound** | Cross-platform desktop music streaming app with modern UI |
+| [**OpenSound**](https://github.com/youtsuhodev/OpenSound) | Cross-platform desktop music streaming app with modern UI |
 | **Heartopia** | Collaborative wiki platform for communities |
 | **Fennec** | Privacy-focused browser extension |
 
@@ -105,10 +89,7 @@ I'm a professional software engineer specializing in Rust, TypeScript, and JavaS
 <p align="center">
   <i>Building things, one commit at a time.</i> 🚀
   <br/><br/>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random developer quote">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:905cde,100:236ad3&height=120&section=footer">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:905cde,100:236ad3&height=120&section=footer" alt="footer">
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:905cde,100:236ad3&height=120&section=footer" alt="">
